@@ -1,5 +1,22 @@
 @model IEnumerable<Tienda.Inventario.Models.Producto>
 
+<style>
+    table.table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    table.table th,
+    table.table td {
+        overflow-wrap: anywhere;
+    }
+
+    table.table th:last-child,
+    table.table td:last-child {
+        width: 160px;
+    }
+</style>
+
 @{
     ViewData["Title"] = "Productos";
 }

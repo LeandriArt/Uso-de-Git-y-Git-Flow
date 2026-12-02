@@ -487,3 +487,11 @@ inventario.db
 inventario.db-shm
 inventario.db-wal
 inventario.db-journal
+
+# Ejecuciones locales: bases, claves temporales y diagnósticos.
+/Evidencias/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+**/claves/

@@ -1,0 +1,122 @@
+﻿[
+  {
+    "Nombre": "TC01_LoginCorrecto",
+    "Historia": "HU01",
+    "Estado": "Passed",
+    "Segundos": 3.1863428,
+    "Captura": "capturas/TC01.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC02_LoginCredencialesIncorrectas",
+    "Historia": "HU01",
+    "Estado": "Passed",
+    "Segundos": 3.0317012,
+    "Captura": "capturas/TC02.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC03_LoginLimitesDeLongitud",
+    "Historia": "HU01",
+    "Estado": "Passed",
+    "Segundos": 2.7282454,
+    "Captura": "capturas/TC03.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC04_CrearProductoCorrecto",
+    "Historia": "HU02",
+    "Estado": "Passed",
+    "Segundos": 3.9329449,
+    "Captura": "capturas/TC04.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC05_CrearSinNombreEsRechazado",
+    "Historia": "HU02",
+    "Estado": "Passed",
+    "Segundos": 3.1481699,
+    "Captura": "capturas/TC05.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC06_CrearEnLosLimitesPermitidos",
+    "Historia": "HU02",
+    "Estado": "Passed",
+    "Segundos": 3.5669095,
+    "Captura": "capturas/TC06.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC07_ConsultarProductoPersistido",
+    "Historia": "HU03",
+    "Estado": "Passed",
+    "Segundos": 3.2411472,
+    "Captura": "capturas/TC07.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC08_ConsultarSinSesionEsRechazado",
+    "Historia": "HU03",
+    "Estado": "Passed",
+    "Segundos": 2.6327917,
+    "Captura": "capturas/TC08.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC09_ConsultarTextosEnLongitudMaxima",
+    "Historia": "HU03",
+    "Estado": "Passed",
+    "Segundos": 3.7207107,
+    "Captura": "capturas/TC09.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC10_EditarProductoCorrecto",
+    "Historia": "HU04",
+    "Estado": "Passed",
+    "Segundos": 4.2286625,
+    "Captura": "capturas/TC10.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC11_EditarSinNombreConservaLosDatos",
+    "Historia": "HU04",
+    "Estado": "Passed",
+    "Segundos": 3.9273245,
+    "Captura": "capturas/TC11.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC12_EditarEnLosLimitesPermitidos",
+    "Historia": "HU04",
+    "Estado": "Passed",
+    "Segundos": 4.7392233,
+    "Captura": "capturas/TC12.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC13_EliminarSoloElProductoElegido",
+    "Historia": "HU05",
+    "Estado": "Passed",
+    "Segundos": 4.8965385,
+    "Captura": "capturas/TC13.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC14_CancelarEliminacionConservaProducto",
+    "Historia": "HU05",
+    "Estado": "Passed",
+    "Segundos": 3.7119296,
+    "Captura": "capturas/TC14.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC15_EliminarUltimoProductoDejaListadoVacio",
+    "Historia": "HU05",
+    "Estado": "Passed",
+    "Segundos": 4.1881113,
+    "Captura": "capturas/TC15.png",
+    "Error": ""
+  }
+]
