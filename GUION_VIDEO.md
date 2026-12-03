@@ -29,7 +29,7 @@ dotnet test .\Tienda.Inventario.Tests\Tienda.Inventario.Tests.csproj --logger "t
 
 ## 2. Historias de usuario — 30 segundos
 
-(Abre el tablero real de Jira o Azure DevOps. Muestra las cinco historias y abre una para enseñar los criterios de aceptación y rechazo. Esta parte se graba cuando las historias ya estén publicadas; el documento de GitHub no sustituye el tablero.)
+(Abre https://marcosmg0914.atlassian.net/jira/software/projects/TI/boards/36. Muestra las historias TI-1 a TI-5 y abre TI-1 para enseñar los criterios de aceptación y rechazo. Las cinco ya están publicadas; el documento de GitHub no sustituye el tablero.)
 
 «Las cinco historias corresponden al inicio de sesión y a las cuatro operaciones del CRUD. Cada historia tiene sus criterios de aceptación y rechazo y tres escenarios: un camino feliz, uno negativo y uno de límites.»
 

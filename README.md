@@ -75,7 +75,7 @@ La evidencia de la ejecución de entrega se conserva en [docs/evidencias/reporte
 - [Plan y trazabilidad de pruebas](docs/PLAN_PRUEBAS.md).
 - [Estado de los enlaces de entrega](docs/ENTREGA.md).
 
-**Las historias deben publicarse en Jira o Azure DevOps.** Estos archivos son material de preparación y no sustituyen el tablero exigido por la tarea. El video debe publicarse en YouTube o OneDrive y los tres enlaces deben ser accesibles al docente.
+Las cinco historias están publicadas en el [tablero de Jira](https://marcosmg0914.atlassian.net/jira/software/projects/TI/boards/36), de TI-1 a TI-5. Los documentos y el CSV son copias de preparación; no sustituyen ese tablero. Todavía debe confirmarse el acceso del docente a Jira. El video debe publicarse en YouTube o OneDrive y los tres enlaces deben ser accesibles al docente.
 
 ## Organización del código
 
