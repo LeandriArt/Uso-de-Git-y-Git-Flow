@@ -274,11 +274,31 @@ public static class Reporte
         string E(string texto) => WebUtility.HtmlEncode(texto);
         var ordenados = resultados.OrderBy(r => r.Nombre).ToList();
         int correctas = ordenados.Count(r => r.Estado == "Passed");
+        string Id(Resultado resultado) => E(resultado.Nombre.Split('_')[0]);
+        int capturasIncluidas = 0;
+        var galeria = string.Join("", ordenados.Select(r =>
+        {
+            string archivo = Path.Combine(carpeta, r.Captura);
+            string evidencia;
+            if (r.Captura.Length > 0 && File.Exists(archivo))
+            {
+                string datos = Convert.ToBase64String(File.ReadAllBytes(archivo));
+                evidencia = $"<img loading=\"lazy\" src=\"data:image/png;base64,{datos}\" alt=\"Captura de {E(r.Nombre)}\" />";
+                capturasIncluidas++;
+            }
+            else evidencia = "<p class=\"error\">No se encontró la captura de este escenario.</p>";
+            return $"""
+                <details class="evidencia" id="{Id(r)}" open>
+                <summary><strong>{E(r.Nombre)}</strong><span>{E(r.Historia)} · {(r.Estado == "Passed" ? "Correcta" : E(r.Estado))} · {r.Segundos.ToString("F2", CultureInfo.InvariantCulture)} s</span></summary>
+                <figure>{evidencia}<figcaption>{E(r.Captura)} · Captura automática al finalizar el escenario.</figcaption></figure>
+                </details>
+                """;
+        }));
         var filas = string.Join("", ordenados.Select(r => $"""
             <tr><td>{E(r.Historia)}</td><td>{E(r.Nombre)}</td>
             <td class="{(r.Estado == "Passed" ? "ok" : "error")}">{(r.Estado == "Passed" ? "Correcta" : E(r.Estado))}</td>
             <td>{r.Segundos.ToString("F2", CultureInfo.InvariantCulture)} s</td>
-            <td>{(r.Captura.Length > 0 ? $"<a href=\"{E(r.Captura)}\">Ver captura</a>" : "No disponible")}</td></tr>
+            <td><a href="#{Id(r)}">Ver captura</a></td></tr>
             {(r.Error.Length > 0 ? $"<tr><td colspan=\"5\"><pre>{E(r.Error)}</pre></td></tr>" : "")}
             """));
         string html = $$"""
@@ -291,15 +311,24 @@ public static class Reporte
             .card b{display:block;font-size:32px}.ok{color:#08763e;font-weight:700}.error{color:#b42318;font-weight:700}
             table{width:100%;border-collapse:collapse;background:white}td,th{padding:15px;text-align:left;border-bottom:1px solid #e4e8ee}
             th{background:#182b49;color:white}a{color:#1755bd}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+            .tabla{overflow-x:auto}.evidencia{background:white;border:1px solid #dce3ed;border-radius:12px;margin:20px 0;scroll-margin-top:20px}
+            summary{padding:20px;cursor:pointer}summary strong{overflow-wrap:anywhere}summary span{display:block;margin:8px 0 0 18px;color:#52647d;font-size:14px}
+            figure{margin:0;padding:0 20px 20px}figure img{display:block;width:100%;height:auto;border:1px solid #e4e8ee;border-radius:6px}
+            figcaption{padding-top:10px;color:#52647d;font-size:13px}h2{margin-top:36px}
+            @media print{body{padding:0;background:white}summary{cursor:default}.evidencia{break-inside:avoid} }
             footer{margin:24px 0;color:#52647d} @media(max-width:700px){body{padding:12px}.cards{flex-wrap:wrap}td,th{padding:7px} }</style>
             <main><p class="sub">TAREA 4 · PRUEBAS AUTOMATIZADAS</p><h1>Tienda.Inventario</h1>
             <p class="sub">Selenium WebDriver · C# · NUnit · Microsoft Edge · {{DateTimeOffset.Now:yyyy-MM-dd HH:mm:ss zzz}}</p>
             <div class="cards"><div class="card"><b>{{ordenados.Count}}</b>Escenarios ejecutados</div>
             <div class="card ok"><b>{{correctas}}</b>Correctos</div>
             <div class="card error"><b>{{ordenados.Count - correctas}}</b>Con incidencias</div>
-            <div class="card"><b>{{ordenados.Count(r => r.Captura.Length > 0)}}</b>Capturas</div></div>
-            <table><thead><tr><th>Historia</th><th>Escenario</th><th>Resultado</th><th>Duración</th><th>Evidencia</th></tr></thead>
-            <tbody>{{filas}}</tbody></table><footer>Servidor y SQLite independientes por ejecución. Cada captura se genera antes de limpiar los datos y cerrar el navegador.
+            <div class="card"><b>{{capturasIncluidas}}</b>Capturas incluidas</div></div>
+            <p class="sub">Reporte autocontenido: las imágenes están dentro de este HTML. Puede abrirse sin internet y sin la carpeta de capturas.</p>
+            <div class="tabla"><table><thead><tr><th>Historia</th><th>Escenario</th><th>Resultado</th><th>Duración</th><th>Evidencia</th></tr></thead>
+            <tbody>{{filas}}</tbody></table></div>
+            <h2>Capturas de los escenarios</h2><p class="sub">Pulsa el encabezado de un escenario para contraer o desplegar su captura.</p>
+            {{galeria}}
+            <footer>Servidor y SQLite independientes por ejecución. Cada captura se genera antes de limpiar los datos y cerrar el navegador.
             Los resultados corresponden exclusivamente a esta ejecución; no representan cobertura de todo el sistema.</footer></main></html>
             """;
         File.WriteAllText(Path.Combine(carpeta, "reporte.html"), html, Encoding.UTF8);

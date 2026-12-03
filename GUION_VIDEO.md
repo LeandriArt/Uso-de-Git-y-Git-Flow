@@ -183,7 +183,7 @@ Navegador.GetScreenshot().SaveAsFile(
 
 (Abre el `reporte.html` de la ejecución que acabas de grabar, desde la carpeta indicada por la terminal en `Evidencias`. Muestra los resultados y abre al menos una captura. Puedes abrir el archivo en el navegador desde el Explorador de archivos.)
 
-«El reporte HTML muestra los quince escenarios, su historia de usuario, el estado, la duración y el enlace a la captura. También se genera un archivo TRX con los resultados de ejecución.»
+«El reporte HTML muestra los quince escenarios, su historia de usuario, el estado, la duración y las capturas incrustadas en el mismo archivo. Se puede abrir sin internet. También se genera un archivo TRX con los resultados de ejecución.»
 
 ## 7. Cierre — 15 segundos
 

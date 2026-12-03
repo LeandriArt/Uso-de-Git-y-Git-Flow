@@ -58,7 +58,7 @@ Los tres tipos de escenario cubren estos casos concretos; no implican cobertura 
 
 Cada ejecución crea `Evidencias/AAAAMMDD-HHMMSS/` con:
 
-- `reporte.html`: resultados, duración y enlace a cada captura.
+- `reporte.html`: resultados, duración y las capturas incrustadas en el mismo HTML; se abre sin internet y sin archivos externos.
 - `capturas/TC01.png` a `TC15.png`: capturas automáticas antes de limpiar y cerrar Edge.
 - `resultados.json`: resultados estructurados de esa ejecución.
 - Archivos locales de diagnóstico, SQLite y claves de la instancia temporal, excluidos de Git.
