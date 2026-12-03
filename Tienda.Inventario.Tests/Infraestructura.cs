@@ -29,8 +29,9 @@ public class EntornoPruebas
         while (carpeta != null && !File.Exists(Path.Combine(carpeta.FullName, "Tienda.Inventario.slnx")))
             carpeta = carpeta.Parent;
         Raiz = carpeta?.FullName ?? throw new InvalidOperationException("No se encontró la solución.");
-        Evidencias = Path.Combine(Raiz, "Evidencias", DateTime.Now.ToString("yyyyMMdd-HHmmss"));
-        Directory.CreateDirectory(Path.Combine(Evidencias, "capturas"));
+        Evidencias = Path.Combine(Path.GetTempPath(), "TiendaInventarioPruebas",
+            DateTime.Now.ToString("yyyyMMdd-HHmmss-fff"));
+        Directory.CreateDirectory(Evidencias);
         Resultados.Clear();
 
         var puerto = new TcpListener(IPAddress.Loopback, 0);
@@ -87,7 +88,13 @@ public class EntornoPruebas
             {
                 Reporte.Generar(Evidencias, Resultados);
                 File.WriteAllText(Path.Combine(Evidencias, "servidor.log"), salida.ToString());
-                TestContext.Progress.WriteLine("REPORTE HTML: " + Path.Combine(Evidencias, "reporte.html"));
+                foreach (string nombre in new[] { "reporte.html", "resultados.json" })
+                    File.Copy(Path.Combine(Evidencias, nombre), Path.Combine(Raiz, nombre), true);
+                foreach (var resultado in Resultados.Where(r => r.Captura.Length > 0))
+                    File.Copy(Path.Combine(Evidencias, resultado.Captura),
+                        Path.Combine(Raiz, Path.GetFileName(resultado.Captura)), true);
+                TestContext.Progress.WriteLine("PROYECTO: " + Raiz);
+                TestContext.Progress.WriteLine("REPORTE HTML: " + Path.Combine(Raiz, "reporte.html"));
             }
         }
         finally
@@ -129,7 +136,7 @@ public abstract class PruebaBase
     public void GuardarEvidenciaYCerrar()
     {
         var contexto = TestContext.CurrentContext;
-        string captura = "capturas/" + contexto.Test.Name.Split('_')[0] + ".png";
+        string captura = contexto.Test.Name.Split('_')[0] + ".png";
         string error = contexto.Result.Message ?? "";
         string estado = contexto.Result.Outcome.Status.ToString();
         string falloInfraestructura = "";
@@ -138,7 +145,6 @@ public abstract class PruebaBase
             if (Navegador != null)
             {
                 Navegador.GetScreenshot().SaveAsFile(Path.Combine(EntornoPruebas.Evidencias, captura));
-                TestContext.AddTestAttachment(Path.Combine(EntornoPruebas.Evidencias, captura));
             }
             else throw new InvalidOperationException("No se creó el navegador.");
         }
@@ -323,13 +329,11 @@ public static class Reporte
             <div class="card ok"><b>{{correctas}}</b>Correctos</div>
             <div class="card error"><b>{{ordenados.Count - correctas}}</b>Con incidencias</div>
             <div class="card"><b>{{capturasIncluidas}}</b>Capturas incluidas</div></div>
-            <p class="sub">Reporte autocontenido: las imágenes están dentro de este HTML. Puede abrirse sin internet y sin la carpeta de capturas.</p>
             <div class="tabla"><table><thead><tr><th>Historia</th><th>Escenario</th><th>Resultado</th><th>Duración</th><th>Evidencia</th></tr></thead>
             <tbody>{{filas}}</tbody></table></div>
-            <h2>Capturas de los escenarios</h2><p class="sub">Pulsa el encabezado de un escenario para contraer o desplegar su captura.</p>
+            <h2>Capturas de los escenarios</h2>
             {{galeria}}
-            <footer>Servidor y SQLite independientes por ejecución. Cada captura se genera antes de limpiar los datos y cerrar el navegador.
-            Los resultados corresponden exclusivamente a esta ejecución; no representan cobertura de todo el sistema.</footer></main></html>
+            <footer>Selenium WebDriver · NUnit · ASP.NET Core MVC · SQLite</footer></main></html>
             """;
         File.WriteAllText(Path.Combine(carpeta, "reporte.html"), html, Encoding.UTF8);
         File.WriteAllText(Path.Combine(carpeta, "resultados.json"), JsonSerializer.Serialize(ordenados,

@@ -28,7 +28,7 @@ Aplicación individual: Tienda.Inventario. Automatización: C# / Selenium WebDri
 2. El entorno levanta su servidor, puerto y base de prueba, sin depender del inventario abierto manualmente.
 3. Cada prueba utiliza un nuevo Edge, esperas explícitas y datos únicos. Los controles se activan con Enter mediante Selenium.
 4. Al finalizar cada escenario, se captura la página, se registra el resultado real de NUnit y se limpian exclusivamente los productos de esa prueba.
-5. Se escribe un reporte HTML con duración y enlaces a capturas; el TRX queda disponible para contrastar resultados.
+5. Se escribe en la raíz un reporte HTML con duración y capturas incrustadas, junto con el resultado TRX.
 
 ## Alcance y límites
 

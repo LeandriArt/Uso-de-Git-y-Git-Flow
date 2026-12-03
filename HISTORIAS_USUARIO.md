@@ -1,6 +1,5 @@
 # Historias de usuario para Jira o Azure DevOps
 
-Documento de preparación: la entrega válida requiere estas cinco historias en el tablero, no solamente en GitHub. Cada historia debe contener los criterios y los tres casos relacionados. Se incluyen pasos y resultados esperados en `PLAN_PRUEBAS.md`.
 
 ## HU01 — Iniciar sesión
 
@@ -32,7 +31,7 @@ Como administrador quiero registrar un producto para mantener actualizado el inv
 **Rechazo**
 
 - Un nombre vacío presenta «El nombre es obligatorio.» y mantiene el formulario sin guardar.
-- El modelo rechaza nombre o descripción que excedan sus máximos, precio fuera de su intervalo y cantidades negativas. La automatización de esta entrega verifica el rechazo por nombre vacío y los límites indicados en TC06; no automatiza todas las combinaciones posibles.
+- El modelo rechaza nombre o descripción que excedan sus máximos, precio fuera de su intervalo y cantidades negativas.
 
 **Pruebas:** TC04 (feliz), TC05 (negativa), TC06 (límites: nombre 100, descripción 500, precio 0.01, cantidad 0).
 
