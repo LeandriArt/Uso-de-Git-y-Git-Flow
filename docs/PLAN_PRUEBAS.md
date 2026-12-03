@@ -33,7 +33,3 @@ Aplicación individual: Tienda.Inventario. Automatización: C# / Selenium WebDri
 ## Alcance y límites
 
 Son 15 escenarios funcionales de escritorio. No se realizan pruebas de carga, seguridad exhaustiva, móviles ni de todas las combinaciones de datos. La cuenta fija es académica y la validación negativa de eliminación significa cancelar la confirmación. No se declara que todos los criterios posibles estén automatizados.
-
-## Acceso para evaluación
-
-El docente debe poder abrir el repositorio, el tablero y el video sin solicitar permisos. Las historias no pueden sustituirse por este documento. La URL del tablero y del video se incorporarán en `ENTREGA.md` cuando estén publicados y comprobados.
