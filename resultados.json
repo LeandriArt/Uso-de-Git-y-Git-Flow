@@ -3,7 +3,7 @@
     "Nombre": "TC01_LoginCorrecto",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 3.7887503,
+    "Segundos": 3.7330795,
     "Captura": "TC01.png",
     "Error": ""
   },
@@ -11,7 +11,7 @@
     "Nombre": "TC02_LoginCredencialesIncorrectas",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 2.7780522,
+    "Segundos": 2.7822208,
     "Captura": "TC02.png",
     "Error": ""
   },
@@ -19,7 +19,7 @@
     "Nombre": "TC03_LoginLimitesDeLongitud",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 2.6544585,
+    "Segundos": 2.6829837,
     "Captura": "TC03.png",
     "Error": ""
   },
@@ -27,7 +27,7 @@
     "Nombre": "TC04_CrearProductoCorrecto",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 3.7979444,
+    "Segundos": 3.932764,
     "Captura": "TC04.png",
     "Error": ""
   },
@@ -35,7 +35,7 @@
     "Nombre": "TC05_CrearSinNombreEsRechazado",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 3.0754041,
+    "Segundos": 3.0985075,
     "Captura": "TC05.png",
     "Error": ""
   },
@@ -43,7 +43,7 @@
     "Nombre": "TC06_CrearEnLosLimitesPermitidos",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 4.0852996,
+    "Segundos": 3.7827518,
     "Captura": "TC06.png",
     "Error": ""
   },
@@ -51,7 +51,7 @@
     "Nombre": "TC07_ConsultarProductoPersistido",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 3.5774121,
+    "Segundos": 3.469625,
     "Captura": "TC07.png",
     "Error": ""
   },
@@ -59,7 +59,7 @@
     "Nombre": "TC08_ConsultarSinSesionEsRechazado",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 2.8035549,
+    "Segundos": 2.489058,
     "Captura": "TC08.png",
     "Error": ""
   },
@@ -67,7 +67,7 @@
     "Nombre": "TC09_ConsultarTextosEnLongitudMaxima",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 3.9821882,
+    "Segundos": 3.822687,
     "Captura": "TC09.png",
     "Error": ""
   },
@@ -75,7 +75,7 @@
     "Nombre": "TC10_EditarProductoCorrecto",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 4.5819944,
+    "Segundos": 4.5087738,
     "Captura": "TC10.png",
     "Error": ""
   },
@@ -83,7 +83,7 @@
     "Nombre": "TC11_EditarSinNombreConservaLosDatos",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 3.9559369,
+    "Segundos": 4.1549337,
     "Captura": "TC11.png",
     "Error": ""
   },
@@ -91,7 +91,7 @@
     "Nombre": "TC12_EditarEnLosLimitesPermitidos",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 4.779813,
+    "Segundos": 4.7289123,
     "Captura": "TC12.png",
     "Error": ""
   },
@@ -99,7 +99,7 @@
     "Nombre": "TC13_EliminarSoloElProductoElegido",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 5.0711609,
+    "Segundos": 5.0844397,
     "Captura": "TC13.png",
     "Error": ""
   },
@@ -107,7 +107,7 @@
     "Nombre": "TC14_CancelarEliminacionConservaProducto",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 3.7132704,
+    "Segundos": 3.7424069,
     "Captura": "TC14.png",
     "Error": ""
   },
@@ -115,7 +115,7 @@
     "Nombre": "TC15_EliminarUltimoProductoDejaListadoVacio",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 4.0970837,
+    "Segundos": 4.1566047,
     "Captura": "TC15.png",
     "Error": ""
   }
