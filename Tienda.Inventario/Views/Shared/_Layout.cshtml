@@ -1,56 +1,28 @@
-﻿<!DOCTYPE html>
+@{ var signedIn = User.Identity?.IsAuthenticated == true; }
+<!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Tienda.Inventario</title>
-    <script type="importmap"></script>
-    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/Tienda.Inventario.styles.css" asp-append-version="true" />
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>@ViewData["Title"] · Tienda.Inventario</title>
+<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
-<body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">Tienda.Inventario</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Productos" asp-action="Index">Productos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacidad</a>
-                        </li>
-                    </ul>
-                    @if (User.Identity?.IsAuthenticated == true)
-                    {
-                        <form asp-controller="Cuenta" asp-action="Logout" method="post">
-                            <button id="btn-logout" class="btn btn-outline-secondary" type="submit">Cerrar sesión</button>
-                        </form>
-                    }
-                </div>
-            </div>
-        </nav>
-    </header>
-    <div class="container">
-        <main role="main" class="pb-3">
-            @RenderBody()
-        </main>
-    </div>
-
-    <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2026 - Tienda.Inventario - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-        </div>
-    </footer>
-    <script src="~/lib/jquery/dist/jquery.min.js"></script>
-    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
-    @await RenderSectionAsync("Scripts", required: false)
-</body>
-</html>
+<body class="@(signedIn ? "workspace" : "access-page")">
+<a href="#main-content" class="skip-link">Saltar al contenido</a>
+@if (signedIn) {
+<aside class="sidebar" aria-label="Menú principal">
+<a class="brand" asp-controller="Productos" asp-action="Index"><span class="brand-mark" aria-hidden="true">▦</span><span>Tienda<span class="brand-sub">INVENTARIO</span></span></a>
+<p class="nav-caption">ESPACIO DE TRABAJO</p>
+<nav><a class="side-link selected" asp-controller="Productos" asp-action="Index"><span aria-hidden="true">▦</span> Inventario</a><a class="side-link" asp-controller="Home" asp-action="Privacy"><span aria-hidden="true">◇</span> Privacidad</a></nav>
+<div class="sidebar-note"><span class="status-dot"></span> Todo en su lugar.<p>Tu inventario, bajo control.</p></div>
+<div class="account"><span class="avatar">AD</span><div><strong>@User.Identity?.Name</strong><span>Sesión activa</span></div><form asp-controller="Cuenta" asp-action="Logout" method="post"><button id="btn-logout" class="logout" type="submit" title="Cerrar sesión" aria-label="Cerrar sesión">↗</button></form></div>
+</aside>
+}
+<div class="main-shell">
+@if (signedIn) { <header class="topbar"><span>Administración <span class="divider">/</span> <strong>@ViewData["Title"]</strong></span><span class="topbar-label">Tienda.Inventario <span class="version">v1.0</span></span></header> }
+<main id="main-content" class="@(signedIn ? "page-content" : "access-content")">@RenderBody()</main>
+<footer class="app-footer"><span>© @DateTime.Now.Year Tienda.Inventario</span><span>Organiza mejor. Trabaja tranquilo.</span></footer>
+</div>
+<script src="~/lib/jquery/dist/jquery.min.js"></script><script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script><script src="~/js/site.js" asp-append-version="true"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body></html>

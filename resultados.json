@@ -3,7 +3,7 @@
     "Nombre": "TC01_LoginCorrecto",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 3.7330795,
+    "Segundos": 5.0368915,
     "Captura": "TC01.png",
     "Error": ""
   },
@@ -11,7 +11,7 @@
     "Nombre": "TC02_LoginCredencialesIncorrectas",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 2.7822208,
+    "Segundos": 2.7337769,
     "Captura": "TC02.png",
     "Error": ""
   },
@@ -19,7 +19,7 @@
     "Nombre": "TC03_LoginLimitesDeLongitud",
     "Historia": "HU01",
     "Estado": "Passed",
-    "Segundos": 2.6829837,
+    "Segundos": 2.6745227,
     "Captura": "TC03.png",
     "Error": ""
   },
@@ -27,7 +27,7 @@
     "Nombre": "TC04_CrearProductoCorrecto",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 3.932764,
+    "Segundos": 3.7843489,
     "Captura": "TC04.png",
     "Error": ""
   },
@@ -35,7 +35,7 @@
     "Nombre": "TC05_CrearSinNombreEsRechazado",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 3.0985075,
+    "Segundos": 3.0458514,
     "Captura": "TC05.png",
     "Error": ""
   },
@@ -43,7 +43,7 @@
     "Nombre": "TC06_CrearEnLosLimitesPermitidos",
     "Historia": "HU02",
     "Estado": "Passed",
-    "Segundos": 3.7827518,
+    "Segundos": 3.8509985,
     "Captura": "TC06.png",
     "Error": ""
   },
@@ -51,7 +51,7 @@
     "Nombre": "TC07_ConsultarProductoPersistido",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 3.469625,
+    "Segundos": 3.2871711,
     "Captura": "TC07.png",
     "Error": ""
   },
@@ -59,7 +59,7 @@
     "Nombre": "TC08_ConsultarSinSesionEsRechazado",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 2.489058,
+    "Segundos": 2.4322303,
     "Captura": "TC08.png",
     "Error": ""
   },
@@ -67,7 +67,7 @@
     "Nombre": "TC09_ConsultarTextosEnLongitudMaxima",
     "Historia": "HU03",
     "Estado": "Passed",
-    "Segundos": 3.822687,
+    "Segundos": 3.664303,
     "Captura": "TC09.png",
     "Error": ""
   },
@@ -75,7 +75,7 @@
     "Nombre": "TC10_EditarProductoCorrecto",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 4.5087738,
+    "Segundos": 4.0553082,
     "Captura": "TC10.png",
     "Error": ""
   },
@@ -83,7 +83,7 @@
     "Nombre": "TC11_EditarSinNombreConservaLosDatos",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 4.1549337,
+    "Segundos": 3.9174616,
     "Captura": "TC11.png",
     "Error": ""
   },
@@ -91,7 +91,7 @@
     "Nombre": "TC12_EditarEnLosLimitesPermitidos",
     "Historia": "HU04",
     "Estado": "Passed",
-    "Segundos": 4.7289123,
+    "Segundos": 4.4721122,
     "Captura": "TC12.png",
     "Error": ""
   },
@@ -99,7 +99,7 @@
     "Nombre": "TC13_EliminarSoloElProductoElegido",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 5.0844397,
+    "Segundos": 4.7890568,
     "Captura": "TC13.png",
     "Error": ""
   },
@@ -107,7 +107,7 @@
     "Nombre": "TC14_CancelarEliminacionConservaProducto",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 3.7424069,
+    "Segundos": 3.7751887,
     "Captura": "TC14.png",
     "Error": ""
   },
@@ -115,8 +115,48 @@
     "Nombre": "TC15_EliminarUltimoProductoDejaListadoVacio",
     "Historia": "HU05",
     "Estado": "Passed",
-    "Segundos": 4.1566047,
+    "Segundos": 4.053741,
     "Captura": "TC15.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC16_CerrarSesionBloqueaInventario",
+    "Historia": "HU06",
+    "Estado": "Passed",
+    "Segundos": 2.7154642,
+    "Captura": "TC16.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC17_BusquedaIgnoraAcentosYLimpiaSinResultados",
+    "Historia": "HU07",
+    "Estado": "Passed",
+    "Segundos": 3.4870703,
+    "Captura": "TC17.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC18_FiltroExistenciasSeCombinaConBusqueda",
+    "Historia": "HU08",
+    "Estado": "Passed",
+    "Segundos": 4.1648486,
+    "Captura": "TC18.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC19_ResumenCalculaTotalesReales",
+    "Historia": "HU09",
+    "Estado": "Passed",
+    "Segundos": 3.9727633,
+    "Captura": "TC19.png",
+    "Error": ""
+  },
+  {
+    "Nombre": "TC20_InterfazMovilSinDesbordamientoDePagina",
+    "Historia": "HU10",
+    "Estado": "Passed",
+    "Segundos": 3.9242973,
+    "Captura": "TC20.png",
     "Error": ""
   }
 ]

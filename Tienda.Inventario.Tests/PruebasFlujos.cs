@@ -10,7 +10,7 @@ public class PruebasFlujos : PruebaBase
     {
         Entrar();
         Assert.That(Navegador.FindElement(By.TagName("h1")).Text,
-            Is.EqualTo("Inventario de productos"));
+            Is.EqualTo("Inventario de productos."));
     }
 
     [Test, Property("Historia", "HU01"), Category("Login")]
@@ -123,7 +123,7 @@ public class PruebasFlujos : PruebaBase
         Navegador.Navigate().Refresh();
         VerificarProducto(nuevo, "Descripcion modificada", 75m, 8);
         Assert.That(Navegador.FindElements(By.CssSelector("tbody tr"))
-            .Any(f => f.FindElement(By.TagName("td")).Text == nombre), Is.False);
+            .Any(f => f.FindElement(By.CssSelector("[data-product-name]")).Text == nombre), Is.False);
     }
 
     [Test, Property("Historia", "HU04"), Category("Editar")]
@@ -174,7 +174,7 @@ public class PruebasFlujos : PruebaBase
         EsperarRuta("/Productos");
         Navegador.Navigate().Refresh();
         Assert.That(Navegador.FindElements(By.CssSelector("tbody tr"))
-            .Any(f => f.FindElement(By.TagName("td")).Text == elegido), Is.False);
+            .Any(f => f.FindElement(By.CssSelector("[data-product-name]")).Text == elegido), Is.False);
         VerificarProducto(conservar, "Producto de prueba", 50m, 5);
     }
 
@@ -206,7 +206,7 @@ public class PruebasFlujos : PruebaBase
         EsperarRuta("/Productos");
         Navegador.Navigate().Refresh();
         Assert.That(Navegador.FindElements(By.CssSelector("tbody tr")), Is.Empty);
-        Assert.That(Navegador.FindElement(By.CssSelector(".alert-info")).Text,
+        Assert.That(Navegador.FindElement(By.CssSelector(".empty-state")).Text,
             Does.Contain("no hay productos registrados"));
     }
 }

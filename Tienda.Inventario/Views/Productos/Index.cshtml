@@ -1,72 +1,28 @@
 @model IEnumerable<Tienda.Inventario.Models.Producto>
-
-<style>
-    table.table {
-        width: 100%;
-        table-layout: fixed;
-    }
-
-    table.table th,
-    table.table td {
-        overflow-wrap: anywhere;
-    }
-
-    table.table th:last-child,
-    table.table td:last-child {
-        width: 160px;
-    }
-</style>
-
 @{
-    ViewData["Title"] = "Productos";
+ ViewData["Title"] = "Inventario";
+ var productos = Model.ToList();
+ var unidades = productos.Sum(p => (long)p.Cantidad);
+ var valor = productos.Sum(p => p.Precio * p.Cantidad);
+ var sinStock = productos.Count(p => p.Cantidad == 0);
 }
-
-<h1>Inventario de productos</h1>
-<p>
-    <a asp-action="Create" class="btn btn-primary">
-        Crear producto
-    </a>
-</p>
-@if (!Model.Any())
-{
-    <div class="alert alert-info">
-        Todavía no hay productos registrados.
-    </div>
+<div class="page-heading"><div><p class="eyebrow">TU NEGOCIO, EN ORDEN</p><h1>Inventario de productos<span class="heading-dot">.</span></h1><p class="page-description">Una vista clara de tus productos y sus existencias.</p></div><a asp-action="Create" class="btn btn-primary"><span aria-hidden="true">＋</span> Crear producto</a></div>
+<section class="stats-grid" aria-label="Resumen del inventario">
+<article class="stat-card"><span class="stat-label">Productos registrados <span aria-hidden="true">▦</span></span><strong>@productos.Count.ToString("N0")</strong><span class="stat-note">Referencias en tu catálogo</span></article>
+<article class="stat-card"><span class="stat-label">Unidades disponibles <span aria-hidden="true">◫</span></span><strong>@unidades.ToString("N0")</strong><span class="stat-note">Existencias totales</span></article>
+<article class="stat-card featured"><span class="stat-label">Valor del inventario <span aria-hidden="true">↗</span></span><strong><small>RD$</small> @valor.ToString("N2")</strong><span class="stat-note">Precio × cantidad disponible</span></article>
+<article class="stat-card"><span class="stat-label">Sin existencias <span aria-hidden="true">○</span></span><strong>@sinStock.ToString("N0")</strong><span class="stat-note">Productos con cantidad en cero</span></article>
+</section>
+<section class="surface catalog" aria-labelledby="catalog-title">
+<div class="catalog-header"><div><h2 id="catalog-title">Todos los productos <span class="count-pill">@productos.Count</span></h2><p>Consulta y administra la información de tu catálogo.</p></div><span class="live-label"><span class="status-dot"></span> Inventario actual</span></div>
+@if (!productos.Any()) {
+<div class="empty-state"><span class="empty-icon" aria-hidden="true">▦</span><h3>Tu inventario empieza aquí</h3><p>Todavía no hay productos registrados.</p><a asp-action="Create" class="btn btn-primary">Crear producto</a></div>
+} else {
+<div class="catalog-tools"><div class="search-field"><span aria-hidden="true">⌕</span><label class="visually-hidden" for="product-search">Buscar productos</label><input id="product-search" type="search" placeholder="Buscar por nombre o descripción…" autocomplete="off" /></div><label class="filter-field" for="stock-filter"><span>Existencias</span><select id="stock-filter"><option value="all">Todos</option><option value="available">Disponibles</option><option value="empty">Sin existencias</option></select></label></div>
+<div class="table-responsive"><table class="table inventory-table"><caption class="visually-hidden">Productos registrados y acciones disponibles</caption><thead><tr><th>Nombre</th><th>Descripción</th><th>Precio</th><th>Cantidad</th><th>Acciones</th></tr></thead><tbody>
+@foreach (var producto in productos) {
+<tr data-product-row data-stock="@(producto.Cantidad > 0 ? "available" : "empty")"><td><div class="product-cell"><span class="product-icon" aria-hidden="true">◈</span><div><strong data-product-name>@producto.Nombre</strong><span class="product-reference">REF-@producto.Id.ToString("D4")</span></div></div></td><td class="description-cell" data-product-description>@(string.IsNullOrWhiteSpace(producto.Descripcion) ? "Sin descripción" : producto.Descripcion)</td><td class="price-cell">RD$ @producto.Precio.ToString("N2")</td><td><span class="stock-badge @(producto.Cantidad == 0 ? "stock-empty" : "")"><span class="status-dot"></span>@producto.Cantidad</span></td><td><div class="row-actions"><a asp-action="Edit" asp-route-id="@producto.Id" class="action-edit" aria-label="Editar @producto.Nombre">Editar</a><a asp-action="Delete" asp-route-id="@producto.Id" class="action-delete" aria-label="Eliminar @producto.Nombre">Eliminar</a></div></td></tr>
 }
-else
-{
-    <table class="table table-striped">
-        <thead>
-            <tr>
-                <th>Nombre</th>
-                <th>Descripción</th>
-                <th>Precio</th>
-                <th>Cantidad</th>
-                <th>Acciones</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach (var producto in Model)
-            {
-                <tr>
-                    <td>@producto.Nombre</td>
-                    <td>@producto.Descripcion</td>
-                    <td>RD$ @producto.Precio.ToString("N2")</td>
-                    <td>@producto.Cantidad</td>
-                    <td>
-    <a asp-action="Edit"
-       asp-route-id="@producto.Id"
-       class="btn btn-warning btn-sm">
-        Editar
-    </a>
-    <a asp-action="Delete"
-   asp-route-id="@producto.Id"
-   class="btn btn-danger btn-sm">
-    Eliminar
-</a>
-</td>
-                </tr>
-            }
-        </tbody>
-    </table>
+</tbody></table></div><div id="no-results" class="empty-state compact" hidden><h3>No encontramos productos</h3><p>Prueba con otro nombre o cambia el filtro.</p><button type="button" class="btn btn-light" id="clear-filters">Limpiar filtros</button></div><div class="catalog-footer"><span id="result-count" role="status" aria-live="polite">@productos.Count productos</span><span>Precios expresados en pesos dominicanos</span></div>
 }
+</section>

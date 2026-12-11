@@ -1,36 +1,5 @@
 @model Tienda.Inventario.Models.Producto
-
-@{
-    ViewData["Title"] = "Eliminar producto";
-}
-
-<h1>Eliminar producto</h1>
-
-<div class="alert alert-warning">
-    ¿Seguro que deseas eliminar este producto?
-    Esta acción no se puede deshacer.
-</div>
-
-<dl class="row">
-    <dt class="col-sm-3">Nombre</dt>
-    <dd class="col-sm-9">@Model.Nombre</dd>
-
-    <dt class="col-sm-3">Descripción</dt>
-    <dd class="col-sm-9">@Model.Descripcion</dd>
-
-    <dt class="col-sm-3">Precio</dt>
-    <dd class="col-sm-9">RD$ @Model.Precio.ToString("N2")</dd>
-
-    <dt class="col-sm-3">Cantidad</dt>
-    <dd class="col-sm-9">@Model.Cantidad</dd>
-</dl>
-
-<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
-    <button type="submit" class="btn btn-danger">
-        Confirmar eliminación
-    </button>
-
-    <a asp-action="Index" class="btn btn-secondary">
-        Cancelar
-    </a>
-</form>
+@{ ViewData["Title"] = "Eliminar producto"; }
+<a asp-action="Index" class="back-link">← Volver al inventario</a>
+<div class="page-heading"><div><p class="eyebrow">GESTIÓN DE PRODUCTOS</p><h1>Eliminar producto<span class="heading-dot">.</span></h1><p class="page-description">Revisa la información antes de continuar.</p></div></div>
+<section class="surface delete-panel"><div class="delete-warning"><span aria-hidden="true">!</span><h2>¿Seguro que deseas eliminar este producto?</h2><p>Esta acción no se puede deshacer.</p></div><dl class="detail-grid"><dt>Nombre</dt><dd>@Model.Nombre</dd><dt>Descripción</dt><dd>@(string.IsNullOrWhiteSpace(Model.Descripcion) ? "Sin descripción" : Model.Descripcion)</dd><dt>Precio</dt><dd>RD$ @Model.Precio.ToString("N2")</dd><dt>Cantidad</dt><dd>@Model.Cantidad unidades</dd></dl><form asp-action="Delete" asp-route-id="@Model.Id" method="post" class="form-actions"><a asp-action="Index" class="btn btn-light">Cancelar</a><button type="submit" class="btn btn-danger">Confirmar eliminación</button></form></section>

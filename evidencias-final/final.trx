@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="dbba6c23-3da3-4516-b610-97b7b4cd28ef" name="leand@LAPTOP-L397L8GT 2026-12-10 19:57:48" runUser="LAPTOP-L397L8GT\leand" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T19:57:48.4314404-04:00" queuing="2026-12-10T19:57:48.4314414-04:00" start="2026-12-10T19:57:34.5657222-04:00" finish="2026-12-10T19:59:18.1931173-04:00" />
+  <TestSettings name="default" id="4a98522c-c400-4817-98bf-acf5c894c586">
+    <Deployment runDeploymentRoot="leand_LAPTOP-L397L8GT_2026-12-10_19_57_48" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="cc0f3899-a891-40ae-8ba9-df5e465d3e8d" testId="cb935745-b5e4-c9fe-0663-9c3151daad11" testName="TC02_LoginCredencialesIncorrectas" computerName="LAPTOP-L397L8GT" duration="00:00:02.9922080" startTime="2026-12-10T19:57:48.3641286-04:00" endTime="2026-12-10T19:57:51.3563351-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cc0f3899-a891-40ae-8ba9-df5e465d3e8d" />
+    <UnitTestResult executionId="82f0645f-9522-4efc-a746-96c5195ea105" testId="23209516-9e16-a1dc-f009-4c9f8af2ae17" testName="TC09_ConsultarTextosEnLongitudMaxima" computerName="LAPTOP-L397L8GT" duration="00:00:04.9854430" startTime="2026-12-10T19:58:15.3675445-04:00" endTime="2026-12-10T19:58:20.3529862-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="82f0645f-9522-4efc-a746-96c5195ea105" />
+    <UnitTestResult executionId="95656410-4799-48ed-ae72-5b5e2c303eab" testId="a73480ab-fa8e-be42-e8ec-92eff5cc0912" testName="TC01_LoginCorrecto" computerName="LAPTOP-L397L8GT" duration="00:00:05.2826940" startTime="2026-12-10T19:57:43.0788129-04:00" endTime="2026-12-10T19:57:48.3614143-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="95656410-4799-48ed-ae72-5b5e2c303eab" />
+    <UnitTestResult executionId="69dbb9dc-4238-438b-83d2-334925abe4d2" testId="ea1b4278-f963-31e2-779f-16ca9da31a4c" testName="TC07_ConsultarProductoPersistido" computerName="LAPTOP-L397L8GT" duration="00:00:04.6192870" startTime="2026-12-10T19:58:08.0976261-04:00" endTime="2026-12-10T19:58:12.7169124-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69dbb9dc-4238-438b-83d2-334925abe4d2" />
+    <UnitTestResult executionId="ec74afd1-507b-4fe2-ba86-2b05ac8cc66a" testId="73e2f6d4-f3bf-0d8d-6b52-002cee2de6d3" testName="TC19_ResumenCalculaTotalesReales" computerName="LAPTOP-L397L8GT" duration="00:00:06.0857500" startTime="2026-12-10T19:59:06.5837524-04:00" endTime="2026-12-10T19:59:12.6695017-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec74afd1-507b-4fe2-ba86-2b05ac8cc66a" />
+    <UnitTestResult executionId="9ce97704-f9cf-47bc-8c41-d883eb9b7ee1" testId="b125b239-fc31-e428-f39f-005e01ad350a" testName="TC18_FiltroExistenciasSeCombinaConBusqueda" computerName="LAPTOP-L397L8GT" duration="00:00:06.2993070" startTime="2026-12-10T19:59:00.2843667-04:00" endTime="2026-12-10T19:59:06.5836511-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ce97704-f9cf-47bc-8c41-d883eb9b7ee1" />
+    <UnitTestResult executionId="c55bc84c-1f19-4a46-9202-f49f3026734c" testId="cd72ae80-012e-7127-27c3-e615978c858c" testName="TC06_CrearEnLosLimitesPermitidos" computerName="LAPTOP-L397L8GT" duration="00:00:05.2302070" startTime="2026-12-10T19:58:02.8673155-04:00" endTime="2026-12-10T19:58:08.0975201-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c55bc84c-1f19-4a46-9202-f49f3026734c" />
+    <UnitTestResult executionId="9895855b-eb6f-4ffb-88f1-0bbc94f89d5d" testId="b54746d2-a42a-8d0f-b730-b8a950143414" testName="TC12_EditarEnLosLimitesPermitidos" computerName="LAPTOP-L397L8GT" duration="00:00:05.6440410" startTime="2026-12-10T19:58:30.7670656-04:00" endTime="2026-12-10T19:58:36.4111052-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9895855b-eb6f-4ffb-88f1-0bbc94f89d5d" />
+    <UnitTestResult executionId="371fe1eb-c853-4763-ae0b-6361d1f158c6" testId="7d1ca4f9-4ff3-466c-a7d3-829b8343497d" testName="TC03_LoginLimitesDeLongitud" computerName="LAPTOP-L397L8GT" duration="00:00:02.9224800" startTime="2026-12-10T19:57:51.3564665-04:00" endTime="2026-12-10T19:57:54.2789454-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="371fe1eb-c853-4763-ae0b-6361d1f158c6" />
+    <UnitTestResult executionId="c475fb41-a41d-4ad3-a5f6-fa662e86471e" testId="d8c908f1-a17a-4f72-0905-728005018fc1" testName="TC20_InterfazMovilSinDesbordamientoDePagina" computerName="LAPTOP-L397L8GT" duration="00:00:05.2928879" startTime="2026-12-10T19:59:12.6695863-04:00" endTime="2026-12-10T19:59:17.9624729-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c475fb41-a41d-4ad3-a5f6-fa662e86471e" />
+    <UnitTestResult executionId="0bd0b050-da4d-43c9-8da7-c8f831517be6" testId="01f2803f-465e-d36f-da84-cc320daec27a" testName="TC04_CrearProductoCorrecto" computerName="LAPTOP-L397L8GT" duration="00:00:05.3075680" startTime="2026-12-10T19:57:54.2790269-04:00" endTime="2026-12-10T19:57:59.5865944-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0bd0b050-da4d-43c9-8da7-c8f831517be6" />
+    <UnitTestResult executionId="64c7c315-120e-44b6-839c-b6c1f0f4a27b" testId="ed8fadaf-19f7-7ae9-5cba-9ee5ab6f7e53" testName="TC11_EditarSinNombreConservaLosDatos" computerName="LAPTOP-L397L8GT" duration="00:00:05.2592670" startTime="2026-12-10T19:58:25.5077312-04:00" endTime="2026-12-10T19:58:30.7669968-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="64c7c315-120e-44b6-839c-b6c1f0f4a27b" />
+    <UnitTestResult executionId="fdd8dfdd-fae1-477f-b73a-9b487e427df2" testId="7fd63bba-73f4-35da-7d7a-c625af377f22" testName="TC14_CancelarEliminacionConservaProducto" computerName="LAPTOP-L397L8GT" duration="00:00:05.2975280" startTime="2026-12-10T19:58:42.4074664-04:00" endTime="2026-12-10T19:58:47.7049931-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fdd8dfdd-fae1-477f-b73a-9b487e427df2" />
+    <UnitTestResult executionId="d348e4c4-6d51-402e-a310-2e0a76d2be43" testId="faeb7658-dfd4-dac6-7a65-b196d11c6c55" testName="TC17_BusquedaIgnoraAcentosYLimpiaSinResultados" computerName="LAPTOP-L397L8GT" duration="00:00:04.7950870" startTime="2026-12-10T19:58:55.4892002-04:00" endTime="2026-12-10T19:59:00.2842860-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d348e4c4-6d51-402e-a310-2e0a76d2be43" />
+    <UnitTestResult executionId="f144b910-266a-47d5-acd2-1a137b8ed430" testId="6d04be0f-3f31-1b96-d411-3f4ac6c55be9" testName="TC13_EliminarSoloElProductoElegido" computerName="LAPTOP-L397L8GT" duration="00:00:05.9961390" startTime="2026-12-10T19:58:36.4111757-04:00" endTime="2026-12-10T19:58:42.4073132-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f144b910-266a-47d5-acd2-1a137b8ed430" />
+    <UnitTestResult executionId="63f7c6fe-3b9c-4737-869a-29e08cd5de45" testId="e7f1d3a8-3585-f0ad-a03a-7dfe7e169d82" testName="TC05_CrearSinNombreEsRechazado" computerName="LAPTOP-L397L8GT" duration="00:00:03.2805310" startTime="2026-12-10T19:57:59.5867030-04:00" endTime="2026-12-10T19:58:02.8672331-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63f7c6fe-3b9c-4737-869a-29e08cd5de45" />
+    <UnitTestResult executionId="e8b3c08a-f649-422c-9d0b-c0ba7c3477a5" testId="7078e7ac-cda8-8527-281d-215ebc3a854e" testName="TC15_EliminarUltimoProductoDejaListadoVacio" computerName="LAPTOP-L397L8GT" duration="00:00:04.8428340" startTime="2026-12-10T19:58:47.7050802-04:00" endTime="2026-12-10T19:58:52.5479146-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8b3c08a-f649-422c-9d0b-c0ba7c3477a5" />
+    <UnitTestResult executionId="db087c9d-897d-4886-9813-365f1f66728d" testId="828ebf21-17c4-833f-de5e-269e93f38c65" testName="TC10_EditarProductoCorrecto" computerName="LAPTOP-L397L8GT" duration="00:00:05.1546000" startTime="2026-12-10T19:58:20.3530542-04:00" endTime="2026-12-10T19:58:25.5076533-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="db087c9d-897d-4886-9813-365f1f66728d" />
+    <UnitTestResult executionId="91eccf3e-b8af-40e9-9dfe-8786cfab49a4" testId="77976a72-1d77-aef2-9065-fae0b53b6dcb" testName="TC08_ConsultarSinSesionEsRechazado" computerName="LAPTOP-L397L8GT" duration="00:00:02.6504930" startTime="2026-12-10T19:58:12.7169863-04:00" endTime="2026-12-10T19:58:15.3674778-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91eccf3e-b8af-40e9-9dfe-8786cfab49a4" />
+    <UnitTestResult executionId="f12956fe-80b9-4bb8-9817-790c472c1b16" testId="685455a9-9ea4-5158-6d57-847cc6b25377" testName="TC16_CerrarSesionBloqueaInventario" computerName="LAPTOP-L397L8GT" duration="00:00:02.9362980" startTime="2026-12-10T19:58:52.5528189-04:00" endTime="2026-12-10T19:58:55.4891159-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f12956fe-80b9-4bb8-9817-790c472c1b16" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="TC13_EliminarSoloElProductoElegido" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="6d04be0f-3f31-1b96-d411-3f4ac6c55be9">
+      <Execution id="f144b910-266a-47d5-acd2-1a137b8ed430" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC13_EliminarSoloElProductoElegido" />
+    </UnitTest>
+    <UnitTest name="TC02_LoginCredencialesIncorrectas" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="cb935745-b5e4-c9fe-0663-9c3151daad11">
+      <Execution id="cc0f3899-a891-40ae-8ba9-df5e465d3e8d" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC02_LoginCredencialesIncorrectas" />
+    </UnitTest>
+    <UnitTest name="TC16_CerrarSesionBloqueaInventario" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="685455a9-9ea4-5158-6d57-847cc6b25377">
+      <Execution id="f12956fe-80b9-4bb8-9817-790c472c1b16" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasIncremento" name="TC16_CerrarSesionBloqueaInventario" />
+    </UnitTest>
+    <UnitTest name="TC05_CrearSinNombreEsRechazado" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="e7f1d3a8-3585-f0ad-a03a-7dfe7e169d82">
+      <Execution id="63f7c6fe-3b9c-4737-869a-29e08cd5de45" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC05_CrearSinNombreEsRechazado" />
+    </UnitTest>
+    <UnitTest name="TC08_ConsultarSinSesionEsRechazado" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="77976a72-1d77-aef2-9065-fae0b53b6dcb">
+      <Execution id="91eccf3e-b8af-40e9-9dfe-8786cfab49a4" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC08_ConsultarSinSesionEsRechazado" />
+    </UnitTest>
+    <UnitTest name="TC10_EditarProductoCorrecto" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="828ebf21-17c4-833f-de5e-269e93f38c65">
+      <Execution id="db087c9d-897d-4886-9813-365f1f66728d" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC10_EditarProductoCorrecto" />
+    </UnitTest>
+    <UnitTest name="TC17_BusquedaIgnoraAcentosYLimpiaSinResultados" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="faeb7658-dfd4-dac6-7a65-b196d11c6c55">
+      <Execution id="d348e4c4-6d51-402e-a310-2e0a76d2be43" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasIncremento" name="TC17_BusquedaIgnoraAcentosYLimpiaSinResultados" />
+    </UnitTest>
+    <UnitTest name="TC07_ConsultarProductoPersistido" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="ea1b4278-f963-31e2-779f-16ca9da31a4c">
+      <Execution id="69dbb9dc-4238-438b-83d2-334925abe4d2" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC07_ConsultarProductoPersistido" />
+    </UnitTest>
+    <UnitTest name="TC12_EditarEnLosLimitesPermitidos" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="b54746d2-a42a-8d0f-b730-b8a950143414">
+      <Execution id="9895855b-eb6f-4ffb-88f1-0bbc94f89d5d" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC12_EditarEnLosLimitesPermitidos" />
+    </UnitTest>
+    <UnitTest name="TC03_LoginLimitesDeLongitud" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="7d1ca4f9-4ff3-466c-a7d3-829b8343497d">
+      <Execution id="371fe1eb-c853-4763-ae0b-6361d1f158c6" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC03_LoginLimitesDeLongitud" />
+    </UnitTest>
+    <UnitTest name="TC15_EliminarUltimoProductoDejaListadoVacio" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="7078e7ac-cda8-8527-281d-215ebc3a854e">
+      <Execution id="e8b3c08a-f649-422c-9d0b-c0ba7c3477a5" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC15_EliminarUltimoProductoDejaListadoVacio" />
+    </UnitTest>
+    <UnitTest name="TC11_EditarSinNombreConservaLosDatos" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="ed8fadaf-19f7-7ae9-5cba-9ee5ab6f7e53">
+      <Execution id="64c7c315-120e-44b6-839c-b6c1f0f4a27b" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC11_EditarSinNombreConservaLosDatos" />
+    </UnitTest>
+    <UnitTest name="TC19_ResumenCalculaTotalesReales" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="73e2f6d4-f3bf-0d8d-6b52-002cee2de6d3">
+      <Execution id="ec74afd1-507b-4fe2-ba86-2b05ac8cc66a" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasIncremento" name="TC19_ResumenCalculaTotalesReales" />
+    </UnitTest>
+    <UnitTest name="TC04_CrearProductoCorrecto" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="01f2803f-465e-d36f-da84-cc320daec27a">
+      <Execution id="0bd0b050-da4d-43c9-8da7-c8f831517be6" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC04_CrearProductoCorrecto" />
+    </UnitTest>
+    <UnitTest name="TC18_FiltroExistenciasSeCombinaConBusqueda" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="b125b239-fc31-e428-f39f-005e01ad350a">
+      <Execution id="9ce97704-f9cf-47bc-8c41-d883eb9b7ee1" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasIncremento" name="TC18_FiltroExistenciasSeCombinaConBusqueda" />
+    </UnitTest>
+    <UnitTest name="TC14_CancelarEliminacionConservaProducto" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="7fd63bba-73f4-35da-7d7a-c625af377f22">
+      <Execution id="fdd8dfdd-fae1-477f-b73a-9b487e427df2" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC14_CancelarEliminacionConservaProducto" />
+    </UnitTest>
+    <UnitTest name="TC06_CrearEnLosLimitesPermitidos" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="cd72ae80-012e-7127-27c3-e615978c858c">
+      <Execution id="c55bc84c-1f19-4a46-9202-f49f3026734c" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC06_CrearEnLosLimitesPermitidos" />
+    </UnitTest>
+    <UnitTest name="TC20_InterfazMovilSinDesbordamientoDePagina" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="d8c908f1-a17a-4f72-0905-728005018fc1">
+      <Execution id="c475fb41-a41d-4ad3-a5f6-fa662e86471e" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasIncremento" name="TC20_InterfazMovilSinDesbordamientoDePagina" />
+    </UnitTest>
+    <UnitTest name="TC09_ConsultarTextosEnLongitudMaxima" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="23209516-9e16-a1dc-f009-4c9f8af2ae17">
+      <Execution id="82f0645f-9522-4efc-a746-96c5195ea105" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC09_ConsultarTextosEnLongitudMaxima" />
+    </UnitTest>
+    <UnitTest name="TC01_LoginCorrecto" storage="c:\workspace\tiendainventario-diseno\tienda.inventario.tests\bin\debug\net10.0\tienda.inventario.tests.dll" id="a73480ab-fa8e-be42-e8ec-92eff5cc0912">
+      <Execution id="95656410-4799-48ed-ae72-5b5e2c303eab" />
+      <TestMethod codeBase="C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Tienda.Inventario.Tests.PruebasFlujos" name="TC01_LoginCorrecto" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="cb935745-b5e4-c9fe-0663-9c3151daad11" executionId="cc0f3899-a891-40ae-8ba9-df5e465d3e8d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23209516-9e16-a1dc-f009-4c9f8af2ae17" executionId="82f0645f-9522-4efc-a746-96c5195ea105" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a73480ab-fa8e-be42-e8ec-92eff5cc0912" executionId="95656410-4799-48ed-ae72-5b5e2c303eab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ea1b4278-f963-31e2-779f-16ca9da31a4c" executionId="69dbb9dc-4238-438b-83d2-334925abe4d2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="73e2f6d4-f3bf-0d8d-6b52-002cee2de6d3" executionId="ec74afd1-507b-4fe2-ba86-2b05ac8cc66a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b125b239-fc31-e428-f39f-005e01ad350a" executionId="9ce97704-f9cf-47bc-8c41-d883eb9b7ee1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd72ae80-012e-7127-27c3-e615978c858c" executionId="c55bc84c-1f19-4a46-9202-f49f3026734c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b54746d2-a42a-8d0f-b730-b8a950143414" executionId="9895855b-eb6f-4ffb-88f1-0bbc94f89d5d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d1ca4f9-4ff3-466c-a7d3-829b8343497d" executionId="371fe1eb-c853-4763-ae0b-6361d1f158c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8c908f1-a17a-4f72-0905-728005018fc1" executionId="c475fb41-a41d-4ad3-a5f6-fa662e86471e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01f2803f-465e-d36f-da84-cc320daec27a" executionId="0bd0b050-da4d-43c9-8da7-c8f831517be6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed8fadaf-19f7-7ae9-5cba-9ee5ab6f7e53" executionId="64c7c315-120e-44b6-839c-b6c1f0f4a27b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7fd63bba-73f4-35da-7d7a-c625af377f22" executionId="fdd8dfdd-fae1-477f-b73a-9b487e427df2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="faeb7658-dfd4-dac6-7a65-b196d11c6c55" executionId="d348e4c4-6d51-402e-a310-2e0a76d2be43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6d04be0f-3f31-1b96-d411-3f4ac6c55be9" executionId="f144b910-266a-47d5-acd2-1a137b8ed430" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7f1d3a8-3585-f0ad-a03a-7dfe7e169d82" executionId="63f7c6fe-3b9c-4737-869a-29e08cd5de45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7078e7ac-cda8-8527-281d-215ebc3a854e" executionId="e8b3c08a-f649-422c-9d0b-c0ba7c3477a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="828ebf21-17c4-833f-de5e-269e93f38c65" executionId="db087c9d-897d-4886-9813-365f1f66728d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77976a72-1d77-aef2-9065-fae0b53b6dcb" executionId="91eccf3e-b8af-40e9-9dfe-8786cfab49a4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="685455a9-9ea4-5158-6d57-847cc6b25377" executionId="f12956fe-80b9-4bb8-9817-790c472c1b16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados sin formato de lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos los resultados cargados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="20" executed="20" passed="20" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 5.0.0.0: Test execution started&#xD;
+Running all tests in C:\workspace\TiendaInventario-diseno\Tienda.Inventario.Tests\bin\Debug\net10.0\Tienda.Inventario.Tests.dll&#xD;
+   NUnit3TestExecutor discovered 20 of 20 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+PROYECTO: C:\workspace\TiendaInventario-diseno&#xD;
+REPORTE HTML: C:\workspace\TiendaInventario-diseno\reporte.html&#xD;
+NUnit Adapter 5.0.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

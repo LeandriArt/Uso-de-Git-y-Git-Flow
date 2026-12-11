@@ -113,6 +113,7 @@ public abstract class PruebaBase
     protected EdgeDriver Navegador = null!;
     protected WebDriverWait Espera = null!;
     private readonly HashSet<string> productosCreados = [];
+    private readonly HashSet<string> nombresCreados = [];
     private Stopwatch reloj = null!;
 
     [SetUp]
@@ -120,6 +121,7 @@ public abstract class PruebaBase
     {
         reloj = Stopwatch.StartNew();
         productosCreados.Clear();
+        nombresCreados.Clear();
         var opciones = new EdgeOptions();
         if (Environment.GetEnvironmentVariable("SELENIUM_VISIBLE") != "1")
             opciones.AddArgument("--headless=new");
@@ -165,9 +167,17 @@ public abstract class PruebaBase
         try
         {
             // Solo se eliminan los productos creados por esta prueba en SQLite aislado.
-            if (Navegador != null && productosCreados.Count > 0)
+            if (Navegador != null && (productosCreados.Count > 0 || nombresCreados.Count > 0))
             {
                 Entrar();
+                // Registrar también los guardados si falló una aserción antes de obtener su Id.
+                foreach (var fila in Navegador.FindElements(By.CssSelector("tbody tr")))
+                {
+                    string nombre = fila.FindElement(By.CssSelector("[data-product-name]")).GetDomProperty("textContent") ?? "";
+                    if (!nombresCreados.Contains(nombre)) continue;
+                    var enlace = fila.FindElement(By.CssSelector("a[href*='/Edit/']"));
+                    productosCreados.Add(new Uri(enlace.GetAttribute("href")!).AbsolutePath.Split('/').Last());
+                }
                 foreach (string id in productosCreados)
                 {
                     Ir("/Productos/Delete/" + id);
@@ -234,7 +244,7 @@ public abstract class PruebaBase
 
     protected IWebElement Fila(string nombre) => Espera.Until(driver =>
         driver.FindElements(By.CssSelector("tbody tr")).FirstOrDefault(f =>
-            f.FindElement(By.TagName("td")).Text == nombre))!;
+            f.FindElement(By.CssSelector("[data-product-name]")).GetDomProperty("textContent") == nombre))!;
 
     protected string RegistrarCreado(string nombre)
     {
@@ -246,6 +256,7 @@ public abstract class PruebaBase
 
     protected string Crear(string nombre, string descripcion = "Producto de prueba", string precio = "50", string cantidad = "5")
     {
+        nombresCreados.Add(nombre);
         Ir("/Productos/Create");
         Formulario(nombre, descripcion, precio, cantidad);
         Pulsar(By.CssSelector("main form button[type='submit']"));
@@ -261,8 +272,9 @@ public abstract class PruebaBase
         ((IJavaScriptExecutor)Navegador).ExecuteScript(
             "arguments[0].scrollIntoView({block:'center',behavior:'instant'});", fila);
         var celdas = fila.FindElements(By.TagName("td"));
-        Assert.That(celdas[0].Text, Is.EqualTo(nombre));
-        Assert.That(celdas[1].Text, Is.EqualTo(descripcion));
+        // textContent conserva el dato exacto aunque Edge lo ajuste en varias líneas.
+        Assert.That(celdas[0].FindElement(By.CssSelector("[data-product-name]")).GetDomProperty("textContent"), Is.EqualTo(nombre));
+        Assert.That(celdas[1].GetDomProperty("textContent"), Is.EqualTo(descripcion));
         string importe = celdas[2].Text.Replace("RD$", "").Trim();
         Assert.That(decimal.Parse(importe, CultureInfo.GetCultureInfo("en-US")), Is.EqualTo(precio));
         Assert.That(celdas[3].Text, Is.EqualTo(cantidad.ToString(CultureInfo.InvariantCulture)));
@@ -323,7 +335,7 @@ public static class Reporte
             figcaption{padding-top:10px;color:#52647d;font-size:13px}h2{margin-top:36px}
             @media print{body{padding:0;background:white}summary{cursor:default}.evidencia{break-inside:avoid} }
             footer{margin:24px 0;color:#52647d} @media(max-width:700px){body{padding:12px}.cards{flex-wrap:wrap}td,th{padding:7px} }</style>
-            <main><p class="sub">TAREA 4 · PRUEBAS AUTOMATIZADAS</p><h1>Tienda.Inventario</h1>
+            <main><p class="sub">PROYECTO FINAL · PRUEBAS AUTOMATIZADAS</p><h1>Tienda.Inventario</h1>
             <p class="sub">Selenium WebDriver · C# · NUnit · Microsoft Edge · {{DateTimeOffset.Now:yyyy-MM-dd HH:mm:ss zzz}}</p>
             <div class="cards"><div class="card"><b>{{ordenados.Count}}</b>Escenarios ejecutados</div>
             <div class="card ok"><b>{{correctas}}</b>Correctos</div>
@@ -340,3 +352,4 @@ public static class Reporte
             new JsonSerializerOptions { WriteIndented = true }), Encoding.UTF8);
     }
 }
+
